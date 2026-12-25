@@ -1,0 +1,24 @@
+# ===== Secrets =====
+*.env
+.env
+service_account*.json
+*_secret*
+*_token*
+*.pem
+
+# ===== WordPress Local =====
+wp-config.php
+.htaccess
+
+# ===== Logs =====
+*.log
+debug.log
+
+# ===== OS =====
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+__pycache__/
+*.pyc
